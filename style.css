@@ -34,7 +34,7 @@ body {
   -webkit-font-smoothing: antialiased;
 }
 
-a { color: var(--gold-deep); }
+a { color: #0b57d0; }
 a:focus-visible, button:focus-visible { outline: 2px solid var(--gold-deep); outline-offset: 3px; }
 
 img { max-width: 100%; display: block; }
@@ -171,10 +171,10 @@ nav.site a.current {
 .btn-primary:hover { background: #2c3646; }
 
 .btn-gold {
-  background: var(--gold);
+  background: #0b57d0;
   color: var(--white);
 }
-.btn-gold:hover { background: var(--gold-deep); }
+.btn-gold:hover { background: #0842a0; }
 
 .btn-outline {
   background: transparent;
